@@ -55,3 +55,9 @@ Le pipeline est structuré autour de modules :
 Le code du projet est distribué sous licence MIT.
 
 > Les scripts et le code source sont sous MIT. Le dataset et les données brutes peuvent être soumis à des conditions de licence distinctes, donc vérifie la licence originale du dataset Hugging Face avant toute redistribution des données.
+
+## Contributeur principal
+
+- **Soumana Dama**
+- LinkedIn : https://www.linkedin.com/in/soumana-dama-445096253/
+- Portfolio : https://soumanadama.netlify.app/
